@@ -6,11 +6,11 @@ class Openboot < Formula
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/openbootdotdev/openboot/releases/download/v1.1.1/openboot-darwin-arm64"
-    sha256 "98eacc61cee17d2e848379d5ecd618a832212f46d5b73437bbaa81483d163849"
+    url "https://github.com/openbootdotdev/openboot/releases/download/v1.1.3/openboot-darwin-arm64"
+    sha256 "2582062ca8f6ca2299d86e64be9fec83a6af4e71c1e1403b2f5294033773f8d1"
   else
-    url "https://github.com/openbootdotdev/openboot/releases/download/v1.1.1/openboot-darwin-amd64"
-    sha256 "879914e1c49dbae41b65bc60fe41efac4dc049ffe4689b2ec8cb1ac006af41a8"
+    url "https://github.com/openbootdotdev/openboot/releases/download/v1.1.3/openboot-darwin-amd64"
+    sha256 "01d23818007c1eb29f8159f84f6e38a87c24ae40c68d632c32919ddc5311154f"
   end
 
   def install
